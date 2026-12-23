@@ -23,3 +23,11 @@ Click a **+** beside your character on the main menu. There you find your friend
 When there is a new version, the main menu shows **New update available!** Click it and the game does the rest.
 
 To tell us the good, the bad and the ugly, click a **+**, then **Feedback**.
+
+## Copyright
+
+Copyright © 2026 Frost Heart Studios. All rights reserved.
+
+You may play this alpha for free and share the link to this page. You may not copy, change, sell or upload the game somewhere else, or take out and reuse its code, art, music, sounds or name.
+
+The game is made with [Godot Engine](https://godotengine.org/license), which has its own free license.
