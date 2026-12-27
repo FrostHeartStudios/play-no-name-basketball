@@ -1,10 +1,28 @@
 # No Name Basketball
 
-A pixel-art basketball game by **Frost Heart Studios**. Play 1v1, 2v2, 3v3 and the 3-Point Contest online with friends, or offline against the computer.
+**Big heads, big dunks and a park full of friends.** A pixel-art basketball game by **Frost Heart Studios**, for all ages.
 
-## [Download for Windows](https://github.com/FrostHeartStudios/no-name-basketball-download/releases/latest/download/NoNameBasketball.zip)
+## [⬇ Download for Windows](https://github.com/FrostHeartStudios/play-no-name-basketball/releases/latest/download/NoNameBasketball.zip)
 
-This is an early **alpha test**. Every cosmetic is unlocked for testers.
+Free, about 670 MB. This is an early **alpha test**: things still change, and every cosmetic is unlocked for testers.
+
+## What you can do
+
+- **The Park:** walk around with other people, ride a hoverboard or a flying saucer, wait in the glowing circles and play. Winners keep the court until they lose. A new park opens every two hours.
+- **Casual:** 1v1, 2v2, 3v3 and a wild 3-Point Contest where five players shoot at the same hoop. The computer fills every empty place.
+- **Ranked:** climb from Bronze to Ruby against real people.
+- **Road Trip:** 12 stops, 12 rivals, and a prize at each one.
+- **Private matches and training:** just you and your friends.
+
+## How it plays
+
+Crossovers, step backs, euro steps, alley-oops, picks, blocks and poster dunks, with only a few buttons. Play well and you get **Frosty**: cold air around you, and every basket freezes the backboard. Break somebody's ankles and Eugene, the referee, will have something to say about it.
+
+Play on 12 maps, from a rooftop in the city to a haunted mansion, a candy kingdom and a spaceship.
+
+## Make it yours
+
+Hairstyles, clothes, costumes, back gear, balls, shot trails, dunk explosions, emotes, playercards and rides. They only change how you look and never give anybody an advantage.
 
 ## How to start
 
@@ -12,22 +30,20 @@ This is an early **alpha test**. Every cosmetic is unlocked for testers.
 2. Open the new folder and double-click **NoNameBasketball**.
 3. Windows may say "Windows protected your PC", because this early version is not signed yet. Click **More info**, then **Run anyway**.
 
-New here? Press **Play**, and the game offers a short tutorial.
+Press **Play**, and the game offers a short tutorial.
 
 ## Play with friends
 
-Click a **+** beside your character on the main menu. There you find your friend code and a box for a friend's code.
+Open **Friends** on the main menu. There you find your friend code and a box for a friend's code.
 
 ## Updates and feedback
 
-When there is a new version, the main menu shows **New update available!** Click it and the game does the rest.
+When there is a new version, the main menu shows **New update available!** Click it and the game does the rest. Your progress is kept.
 
-To tell us the good, the bad and the ugly, click a **+**, then **Feedback**.
+Tell us the good, the bad and the ugly: open **Settings**, then **Feedback**.
 
-## Copyright
+**Only download the game from this page.** We never ask for a password or an email address.
 
-Copyright © 2026 Frost Heart Studios. All rights reserved.
+---
 
-You may play this alpha for free and share the link to this page. You may not copy, change, sell or upload the game somewhere else, or take out and reuse its code, art, music, sounds or name.
-
-The game is made with [Godot Engine](https://godotengine.org/license), which has its own free license.
+Copyright © 2026 Frost Heart Studios. All rights reserved. You may play this alpha for free and share the link to this page. You may not copy, change, sell or upload the game somewhere else, or take out and reuse its code, art, music, sounds or name. The game is made with [Godot Engine](https://godotengine.org), which has its own free license.
