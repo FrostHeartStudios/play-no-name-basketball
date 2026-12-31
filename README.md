@@ -4,14 +4,14 @@
 
 ## [⬇ Download for Windows](https://github.com/FrostHeartStudios/play-no-name-basketball/releases/latest/download/NoNameBasketball.zip)
 
-Free, about 670 MB. This is an early **alpha test**: things still change, and every cosmetic is unlocked for testers.
+Free, about 540 MB. This is an early **alpha test**: things still change, and testers can use almost every cosmetic.
 
 ## What you can do
 
 - **The Park:** walk around with other people, ride a hoverboard or a flying saucer, wait in the glowing circles and play. Winners keep the court until they lose. A new park opens every two hours.
 - **Casual:** 1v1, 2v2, 3v3 and a wild 3-Point Contest where five players shoot at the same hoop. The computer fills every empty place.
-- **Ranked:** climb from Bronze to Ruby against real people.
-- **Road Trip:** 12 stops, 12 rivals, and a prize at each one.
+- **Rewards Pass:** Season 0, "New Journey", is free for everybody: play online and win 25 rewards, from a squire's tunic to a knight's armor.
+- **Ranked:** climb from Bronze to Ruby against real people (coming soon).
 - **Private matches and training:** just you and your friends.
 
 ## How it plays
