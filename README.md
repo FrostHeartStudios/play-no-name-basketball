@@ -1,6 +1,6 @@
-# No Name Basketball
+# Frost Basketball
 
-**Big heads, big dunks and a park full of friends.** A pixel-art basketball game by **Frost Heart Studios**, for all ages.
+**Big heads, big dunks and a park full of friends.** A pixel-art basketball game by **FrostRex Games**, for all ages.
 
 ## [⬇ Download for Windows](https://github.com/FrostHeartStudios/play-no-name-basketball/releases/latest/download/NoNameBasketball.zip)
 
@@ -27,7 +27,7 @@ Hairstyles, clothes, costumes, back gear, balls, shot trails, dunk explosions, e
 ## How to start
 
 1. Right-click the downloaded zip and choose **Extract All**.
-2. Open the new folder and double-click **NoNameBasketball**.
+2. Open the new folder and double-click **Frost Basketball**.
 3. Windows may say "Windows protected your PC", because this early version is not signed yet. Click **More info**, then **Run anyway**.
 
 Press **Play**, and the game offers a short tutorial.
@@ -46,4 +46,4 @@ Tell us the good, the bad and the ugly: open **Settings**, then **Feedback**.
 
 ---
 
-Copyright © 2026 Frost Heart Studios. All rights reserved. You may play this alpha for free and share the link to this page. You may not copy, change, sell or upload the game somewhere else, or take out and reuse its code, art, music, sounds or name. The game is made with [Godot Engine](https://godotengine.org), which has its own free license.
+Copyright © 2026 FrostRex Games. All rights reserved. You may play this alpha for free and share the link to this page. You may not copy, change, sell or upload the game somewhere else, or take out and reuse its code, art, music, sounds or name. The game is made with [Godot Engine](https://godotengine.org), which has its own free license.
